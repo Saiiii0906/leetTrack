@@ -276,6 +276,7 @@ A collection of LeetCode questions!
 | [0205-isomorphic-strings](https://github.com/Saiiii0906/leetTrack/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Saiiii0906/leetTrack/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0264-ugly-number-ii) |
 | [0383-ransom-note](https://github.com/Saiiii0906/leetTrack/tree/master/0383-ransom-note) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Saiiii0906/leetTrack/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/Saiiii0906/leetTrack/tree/master/0424-longest-repeating-character-replacement) |
@@ -372,6 +373,7 @@ A collection of LeetCode questions!
 | [0202-happy-number](https://github.com/Saiiii0906/leetTrack/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Saiiii0906/leetTrack/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/Saiiii0906/leetTrack/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0264-ugly-number-ii) |
 | [0282-expression-add-operators](https://github.com/Saiiii0906/leetTrack/tree/master/0282-expression-add-operators) |
 | [0367-valid-perfect-square](https://github.com/Saiiii0906/leetTrack/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/Saiiii0906/leetTrack/tree/master/0415-add-strings) |
@@ -458,6 +460,7 @@ A collection of LeetCode questions!
 | [0131-palindrome-partitioning](https://github.com/Saiiii0906/leetTrack/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Saiiii0906/leetTrack/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Saiiii0906/leetTrack/tree/master/0152-maximum-product-subarray) |
+| [0264-ugly-number-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0264-ugly-number-ii) |
 | [0354-russian-doll-envelopes](https://github.com/Saiiii0906/leetTrack/tree/master/0354-russian-doll-envelopes) |
 | [0392-is-subsequence](https://github.com/Saiiii0906/leetTrack/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0410-split-array-largest-sum) |
@@ -570,6 +573,7 @@ A collection of LeetCode questions!
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Saiiii0906/leetTrack/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/Saiiii0906/leetTrack/tree/master/0239-sliding-window-maximum) |
+| [0264-ugly-number-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0264-ugly-number-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/Saiiii0906/leetTrack/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
