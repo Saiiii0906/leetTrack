@@ -374,6 +374,7 @@ A collection of LeetCode questions!
 | [0204-count-primes](https://github.com/Saiiii0906/leetTrack/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/Saiiii0906/leetTrack/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0264-ugly-number-ii) |
+| [0279-perfect-squares](https://github.com/Saiiii0906/leetTrack/tree/master/0279-perfect-squares) |
 | [0282-expression-add-operators](https://github.com/Saiiii0906/leetTrack/tree/master/0282-expression-add-operators) |
 | [0367-valid-perfect-square](https://github.com/Saiiii0906/leetTrack/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/Saiiii0906/leetTrack/tree/master/0415-add-strings) |
@@ -461,6 +462,7 @@ A collection of LeetCode questions!
 | [0139-word-break](https://github.com/Saiiii0906/leetTrack/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Saiiii0906/leetTrack/tree/master/0152-maximum-product-subarray) |
 | [0264-ugly-number-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0264-ugly-number-ii) |
+| [0279-perfect-squares](https://github.com/Saiiii0906/leetTrack/tree/master/0279-perfect-squares) |
 | [0354-russian-doll-envelopes](https://github.com/Saiiii0906/leetTrack/tree/master/0354-russian-doll-envelopes) |
 | [0392-is-subsequence](https://github.com/Saiiii0906/leetTrack/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0410-split-array-largest-sum) |
@@ -780,6 +782,7 @@ A collection of LeetCode questions!
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/Saiiii0906/leetTrack/tree/master/0279-perfect-squares) |
 | [0416-partition-equal-subset-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0416-partition-equal-subset-sum) |
 ## 0-1 Knapsack
 |  |
@@ -789,6 +792,7 @@ A collection of LeetCode questions!
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Saiiii0906/leetTrack/tree/master/0200-number-of-islands) |
+| [0279-perfect-squares](https://github.com/Saiiii0906/leetTrack/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/Saiiii0906/leetTrack/tree/master/0301-remove-invalid-parentheses) |
 | [0684-redundant-connection](https://github.com/Saiiii0906/leetTrack/tree/master/0684-redundant-connection) |
 | [0994-rotting-oranges](https://github.com/Saiiii0906/leetTrack/tree/master/0994-rotting-oranges) |
@@ -842,4 +846,8 @@ A collection of LeetCode questions!
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Saiiii0906/leetTrack/tree/master/1201-ugly-number-iii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Saiiii0906/leetTrack/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
