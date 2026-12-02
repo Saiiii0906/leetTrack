@@ -643,6 +643,7 @@ A collection of LeetCode questions!
 | [0023-merge-k-sorted-lists](https://github.com/Saiiii0906/leetTrack/tree/master/0023-merge-k-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Saiiii0906/leetTrack/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0148-sort-list](https://github.com/Saiiii0906/leetTrack/tree/master/0148-sort-list) |
+| [0206-reverse-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/0876-middle-of-the-linked-list) |
 ## Geometry
@@ -667,6 +668,7 @@ A collection of LeetCode questions!
 | [0021-merge-two-sorted-lists](https://github.com/Saiiii0906/leetTrack/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/Saiiii0906/leetTrack/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/Saiiii0906/leetTrack/tree/master/0060-permutation-sequence) |
+| [0206-reverse-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Saiiii0906/leetTrack/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/Saiiii0906/leetTrack/tree/master/1922-count-good-numbers) |
 ## Merge Sort
