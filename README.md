@@ -659,6 +659,7 @@ A collection of LeetCode questions!
 | [0206-reverse-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/0237-delete-node-in-a-linked-list) |
+| [0328-odd-even-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/0876-middle-of-the-linked-list) |
 | [2074-reverse-nodes-in-even-length-groups](https://github.com/Saiiii0906/leetTrack/tree/master/2074-reverse-nodes-in-even-length-groups) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
