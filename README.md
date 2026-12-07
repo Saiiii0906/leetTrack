@@ -138,6 +138,7 @@ A collection of LeetCode questions!
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Saiiii0906/leetTrack/tree/master/0067-add-binary) |
 | [0289-game-of-life](https://github.com/Saiiii0906/leetTrack/tree/master/0289-game-of-life) |
 | [0415-add-strings](https://github.com/Saiiii0906/leetTrack/tree/master/0415-add-strings) |
 | [0844-backspace-string-compare](https://github.com/Saiiii0906/leetTrack/tree/master/0844-backspace-string-compare) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions!
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/Saiiii0906/leetTrack/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Saiiii0906/leetTrack/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/Saiiii0906/leetTrack/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/Saiiii0906/leetTrack/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Saiiii0906/leetTrack/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/Saiiii0906/leetTrack/tree/master/0079-word-search) |
@@ -363,6 +365,7 @@ A collection of LeetCode questions!
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Saiiii0906/leetTrack/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/Saiiii0906/leetTrack/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Saiiii0906/leetTrack/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0090-subsets-ii) |
 | [0645-set-mismatch](https://github.com/Saiiii0906/leetTrack/tree/master/0645-set-mismatch) |
@@ -381,6 +384,7 @@ A collection of LeetCode questions!
 | [0060-permutation-sequence](https://github.com/Saiiii0906/leetTrack/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/Saiiii0906/leetTrack/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Saiiii0906/leetTrack/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/Saiiii0906/leetTrack/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Saiiii0906/leetTrack/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Saiiii0906/leetTrack/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Saiiii0906/leetTrack/tree/master/0168-excel-sheet-column-title) |
