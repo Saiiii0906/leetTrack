@@ -99,6 +99,7 @@ A collection of LeetCode questions!
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Saiiii0906/leetTrack/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1901-find-a-peak-element-ii](https://github.com/Saiiii0906/leetTrack/tree/master/1901-find-a-peak-element-ii) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Saiiii0906/leetTrack/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [1992-find-all-groups-of-farmland](https://github.com/Saiiii0906/leetTrack/tree/master/1992-find-all-groups-of-farmland) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Saiiii0906/leetTrack/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Saiiii0906/leetTrack/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2090-k-radius-subarray-averages](https://github.com/Saiiii0906/leetTrack/tree/master/2090-k-radius-subarray-averages) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions!
 | [0661-image-smoother](https://github.com/Saiiii0906/leetTrack/tree/master/0661-image-smoother) |
 | [0994-rotting-oranges](https://github.com/Saiiii0906/leetTrack/tree/master/0994-rotting-oranges) |
 | [1901-find-a-peak-element-ii](https://github.com/Saiiii0906/leetTrack/tree/master/1901-find-a-peak-element-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/Saiiii0906/leetTrack/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Saiiii0906/leetTrack/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Saiiii0906/leetTrack/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2965-find-missing-and-repeated-values](https://github.com/Saiiii0906/leetTrack/tree/master/2965-find-missing-and-repeated-values) |
@@ -811,6 +813,7 @@ A collection of LeetCode questions!
 | [0200-number-of-islands](https://github.com/Saiiii0906/leetTrack/tree/master/0200-number-of-islands) |
 | [0684-redundant-connection](https://github.com/Saiiii0906/leetTrack/tree/master/0684-redundant-connection) |
 | [1192-critical-connections-in-a-network](https://github.com/Saiiii0906/leetTrack/tree/master/1192-critical-connections-in-a-network) |
+| [1992-find-all-groups-of-farmland](https://github.com/Saiiii0906/leetTrack/tree/master/1992-find-all-groups-of-farmland) |
 ## Trie
 |  |
 | ------- |
@@ -866,6 +869,7 @@ A collection of LeetCode questions!
 | [0301-remove-invalid-parentheses](https://github.com/Saiiii0906/leetTrack/tree/master/0301-remove-invalid-parentheses) |
 | [0684-redundant-connection](https://github.com/Saiiii0906/leetTrack/tree/master/0684-redundant-connection) |
 | [0994-rotting-oranges](https://github.com/Saiiii0906/leetTrack/tree/master/0994-rotting-oranges) |
+| [1992-find-all-groups-of-farmland](https://github.com/Saiiii0906/leetTrack/tree/master/1992-find-all-groups-of-farmland) |
 ## Combinatorics
 |  |
 | ------- |
