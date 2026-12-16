@@ -124,6 +124,7 @@ A collection of LeetCode questions!
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Saiiii0906/leetTrack/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Saiiii0906/leetTrack/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Saiiii0906/leetTrack/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Saiiii0906/leetTrack/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Matrix
 |  |
 | ------- |
@@ -516,6 +517,7 @@ A collection of LeetCode questions!
 | [1143-longest-common-subsequence](https://github.com/Saiiii0906/leetTrack/tree/master/1143-longest-common-subsequence) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Saiiii0906/leetTrack/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Saiiii0906/leetTrack/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Saiiii0906/leetTrack/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Stack
 |  |
 | ------- |
