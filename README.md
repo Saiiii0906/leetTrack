@@ -121,6 +121,7 @@ A collection of LeetCode questions!
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/Saiiii0906/leetTrack/tree/master/3233-find-the-count-of-numbers-which-are-not-special) |
 | [3467-transform-array-by-parity](https://github.com/Saiiii0906/leetTrack/tree/master/3467-transform-array-by-parity) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Saiiii0906/leetTrack/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Saiiii0906/leetTrack/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Saiiii0906/leetTrack/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Saiiii0906/leetTrack/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -518,6 +519,7 @@ A collection of LeetCode questions!
 | [1143-longest-common-subsequence](https://github.com/Saiiii0906/leetTrack/tree/master/1143-longest-common-subsequence) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Saiiii0906/leetTrack/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Saiiii0906/leetTrack/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Saiiii0906/leetTrack/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Stack
 |  |
@@ -643,6 +645,7 @@ A collection of LeetCode questions!
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Saiiii0906/leetTrack/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Saiiii0906/leetTrack/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2256-minimum-average-difference](https://github.com/Saiiii0906/leetTrack/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Saiiii0906/leetTrack/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Interactive
 |  |
@@ -933,4 +936,8 @@ A collection of LeetCode questions!
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Saiiii0906/leetTrack/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0142-linked-list-cycle-ii) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
