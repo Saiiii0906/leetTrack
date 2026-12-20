@@ -105,6 +105,7 @@ A collection of LeetCode questions!
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Saiiii0906/leetTrack/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2090-k-radius-subarray-averages](https://github.com/Saiiii0906/leetTrack/tree/master/2090-k-radius-subarray-averages) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Saiiii0906/leetTrack/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2104-sum-of-subarray-ranges](https://github.com/Saiiii0906/leetTrack/tree/master/2104-sum-of-subarray-ranges) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/Saiiii0906/leetTrack/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Saiiii0906/leetTrack/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Saiiii0906/leetTrack/tree/master/2255-count-prefixes-of-a-given-string) |
@@ -552,6 +553,7 @@ A collection of LeetCode questions!
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Saiiii0906/leetTrack/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Saiiii0906/leetTrack/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Saiiii0906/leetTrack/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/Saiiii0906/leetTrack/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Brainteaser
 |  |
@@ -870,6 +872,7 @@ A collection of LeetCode questions!
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Saiiii0906/leetTrack/tree/master/0042-trapping-rain-water) |
 | [0402-remove-k-digits](https://github.com/Saiiii0906/leetTrack/tree/master/0402-remove-k-digits) |
+| [2104-sum-of-subarray-ranges](https://github.com/Saiiii0906/leetTrack/tree/master/2104-sum-of-subarray-ranges) |
 ## Tournament Sort
 |  |
 | ------- |
