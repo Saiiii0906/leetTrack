@@ -58,6 +58,7 @@ A collection of LeetCode questions!
 | [0410-split-array-largest-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0416-partition-equal-subset-sum) |
 | [0493-reverse-pairs](https://github.com/Saiiii0906/leetTrack/tree/master/0493-reverse-pairs) |
+| [0496-next-greater-element-i](https://github.com/Saiiii0906/leetTrack/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Saiiii0906/leetTrack/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/Saiiii0906/leetTrack/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/Saiiii0906/leetTrack/tree/master/0645-set-mismatch) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions!
 | [0424-longest-repeating-character-replacement](https://github.com/Saiiii0906/leetTrack/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Saiiii0906/leetTrack/tree/master/0451-sort-characters-by-frequency) |
+| [0496-next-greater-element-i](https://github.com/Saiiii0906/leetTrack/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/Saiiii0906/leetTrack/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/Saiiii0906/leetTrack/tree/master/0645-set-mismatch) |
 | [0890-find-and-replace-pattern](https://github.com/Saiiii0906/leetTrack/tree/master/0890-find-and-replace-pattern) |
@@ -544,6 +546,7 @@ A collection of LeetCode questions!
 | [0143-reorder-list](https://github.com/Saiiii0906/leetTrack/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/Saiiii0906/leetTrack/tree/master/0402-remove-k-digits) |
+| [0496-next-greater-element-i](https://github.com/Saiiii0906/leetTrack/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/Saiiii0906/leetTrack/tree/master/0678-valid-parenthesis-string) |
 | [0844-backspace-string-compare](https://github.com/Saiiii0906/leetTrack/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/Saiiii0906/leetTrack/tree/master/0856-score-of-parentheses) |
@@ -872,6 +875,7 @@ A collection of LeetCode questions!
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Saiiii0906/leetTrack/tree/master/0042-trapping-rain-water) |
 | [0402-remove-k-digits](https://github.com/Saiiii0906/leetTrack/tree/master/0402-remove-k-digits) |
+| [0496-next-greater-element-i](https://github.com/Saiiii0906/leetTrack/tree/master/0496-next-greater-element-i) |
 | [2104-sum-of-subarray-ranges](https://github.com/Saiiii0906/leetTrack/tree/master/2104-sum-of-subarray-ranges) |
 ## Tournament Sort
 |  |
