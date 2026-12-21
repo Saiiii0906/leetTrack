@@ -100,6 +100,7 @@ A collection of LeetCode questions!
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Saiiii0906/leetTrack/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Saiiii0906/leetTrack/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1901-find-a-peak-element-ii](https://github.com/Saiiii0906/leetTrack/tree/master/1901-find-a-peak-element-ii) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/Saiiii0906/leetTrack/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Saiiii0906/leetTrack/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Saiiii0906/leetTrack/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1992-find-all-groups-of-farmland](https://github.com/Saiiii0906/leetTrack/tree/master/1992-find-all-groups-of-farmland) |
@@ -561,6 +562,7 @@ A collection of LeetCode questions!
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Saiiii0906/leetTrack/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Saiiii0906/leetTrack/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Saiiii0906/leetTrack/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/Saiiii0906/leetTrack/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/Saiiii0906/leetTrack/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Saiiii0906/leetTrack/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Brainteaser
@@ -882,6 +884,7 @@ A collection of LeetCode questions!
 | [0402-remove-k-digits](https://github.com/Saiiii0906/leetTrack/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Saiiii0906/leetTrack/tree/master/0496-next-greater-element-i) |
 | [0907-sum-of-subarray-minimums](https://github.com/Saiiii0906/leetTrack/tree/master/0907-sum-of-subarray-minimums) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/Saiiii0906/leetTrack/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/Saiiii0906/leetTrack/tree/master/2104-sum-of-subarray-ranges) |
 ## Tournament Sort
 |  |
