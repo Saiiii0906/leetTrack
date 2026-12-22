@@ -549,6 +549,7 @@ A collection of LeetCode questions!
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Saiiii0906/leetTrack/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Saiiii0906/leetTrack/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/2547-minimum-cost-to-split-an-array) |
+| [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/Saiiii0906/leetTrack/tree/master/2787-ways-to-express-an-integer-as-sum-of-powers) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Saiiii0906/leetTrack/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Stack
