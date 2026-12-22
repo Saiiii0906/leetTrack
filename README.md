@@ -58,6 +58,7 @@ A collection of LeetCode questions!
 | [0410-split-array-largest-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0416-partition-equal-subset-sum) |
 | [0493-reverse-pairs](https://github.com/Saiiii0906/leetTrack/tree/master/0493-reverse-pairs) |
+| [0494-target-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Saiiii0906/leetTrack/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Saiiii0906/leetTrack/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/Saiiii0906/leetTrack/tree/master/0643-maximum-average-subarray-i) |
@@ -532,6 +533,7 @@ A collection of LeetCode questions!
 | [0392-is-subsequence](https://github.com/Saiiii0906/leetTrack/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Saiiii0906/leetTrack/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/Saiiii0906/leetTrack/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/Saiiii0906/leetTrack/tree/master/0877-stone-game) |
@@ -813,6 +815,7 @@ A collection of LeetCode questions!
 | [0216-combination-sum-iii](https://github.com/Saiiii0906/leetTrack/tree/master/0216-combination-sum-iii) |
 | [0282-expression-add-operators](https://github.com/Saiiii0906/leetTrack/tree/master/0282-expression-add-operators) |
 | [0301-remove-invalid-parentheses](https://github.com/Saiiii0906/leetTrack/tree/master/0301-remove-invalid-parentheses) |
+| [0494-target-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0494-target-sum) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -898,10 +901,12 @@ A collection of LeetCode questions!
 | ------- |
 | [0279-perfect-squares](https://github.com/Saiiii0906/leetTrack/tree/master/0279-perfect-squares) |
 | [0416-partition-equal-subset-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0494-target-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
