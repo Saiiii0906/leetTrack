@@ -281,6 +281,7 @@ A collection of LeetCode questions!
 | [1903-largest-odd-number-in-string](https://github.com/Saiiii0906/leetTrack/tree/master/1903-largest-odd-number-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Saiiii0906/leetTrack/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Saiiii0906/leetTrack/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Saiiii0906/leetTrack/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Saiiii0906/leetTrack/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2262-total-appeal-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/2262-total-appeal-of-a-string) |
@@ -355,6 +356,7 @@ A collection of LeetCode questions!
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Saiiii0906/leetTrack/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Saiiii0906/leetTrack/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Saiiii0906/leetTrack/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2262-total-appeal-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Saiiii0906/leetTrack/tree/master/2301-match-substring-after-replacement) |
