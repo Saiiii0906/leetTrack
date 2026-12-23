@@ -250,6 +250,7 @@ A collection of LeetCode questions!
 | [0678-valid-parenthesis-string](https://github.com/Saiiii0906/leetTrack/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0680-valid-palindrome-ii) |
 | [0796-rotate-string](https://github.com/Saiiii0906/leetTrack/tree/master/0796-rotate-string) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/Saiiii0906/leetTrack/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0844-backspace-string-compare](https://github.com/Saiiii0906/leetTrack/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/Saiiii0906/leetTrack/tree/master/0856-score-of-parentheses) |
 | [0890-find-and-replace-pattern](https://github.com/Saiiii0906/leetTrack/tree/master/0890-find-and-replace-pattern) |
@@ -340,6 +341,7 @@ A collection of LeetCode questions!
 | [0496-next-greater-element-i](https://github.com/Saiiii0906/leetTrack/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/Saiiii0906/leetTrack/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/Saiiii0906/leetTrack/tree/master/0645-set-mismatch) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/Saiiii0906/leetTrack/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0890-find-and-replace-pattern](https://github.com/Saiiii0906/leetTrack/tree/master/0890-find-and-replace-pattern) |
 | [0904-fruit-into-baskets](https://github.com/Saiiii0906/leetTrack/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0930-binary-subarrays-with-sum) |
@@ -545,6 +547,7 @@ A collection of LeetCode questions!
 | [0494-target-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Saiiii0906/leetTrack/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/Saiiii0906/leetTrack/tree/master/0678-valid-parenthesis-string) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/Saiiii0906/leetTrack/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0877-stone-game](https://github.com/Saiiii0906/leetTrack/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/Saiiii0906/leetTrack/tree/master/0907-sum-of-subarray-minimums) |
 | [0940-distinct-subsequences-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0940-distinct-subsequences-ii) |
