@@ -282,6 +282,7 @@ A collection of LeetCode questions!
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Saiiii0906/leetTrack/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Saiiii0906/leetTrack/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/2062-count-vowel-substrings-of-a-string) |
+| [2063-vowels-of-all-substrings](https://github.com/Saiiii0906/leetTrack/tree/master/2063-vowels-of-all-substrings) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Saiiii0906/leetTrack/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Saiiii0906/leetTrack/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2262-total-appeal-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/2262-total-appeal-of-a-string) |
@@ -462,6 +463,7 @@ A collection of LeetCode questions!
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Saiiii0906/leetTrack/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1903-largest-odd-number-in-string](https://github.com/Saiiii0906/leetTrack/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/Saiiii0906/leetTrack/tree/master/1922-count-good-numbers) |
+| [2063-vowels-of-all-substrings](https://github.com/Saiiii0906/leetTrack/tree/master/2063-vowels-of-all-substrings) |
 | [2235-add-two-integers](https://github.com/Saiiii0906/leetTrack/tree/master/2235-add-two-integers) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Saiiii0906/leetTrack/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2427-number-of-common-factors](https://github.com/Saiiii0906/leetTrack/tree/master/2427-number-of-common-factors) |
@@ -555,6 +557,7 @@ A collection of LeetCode questions!
 | [0940-distinct-subsequences-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0940-distinct-subsequences-ii) |
 | [1025-divisor-game](https://github.com/Saiiii0906/leetTrack/tree/master/1025-divisor-game) |
 | [1143-longest-common-subsequence](https://github.com/Saiiii0906/leetTrack/tree/master/1143-longest-common-subsequence) |
+| [2063-vowels-of-all-substrings](https://github.com/Saiiii0906/leetTrack/tree/master/2063-vowels-of-all-substrings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Saiiii0906/leetTrack/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Saiiii0906/leetTrack/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -942,6 +945,7 @@ A collection of LeetCode questions!
 | ------- |
 | [0062-unique-paths](https://github.com/Saiiii0906/leetTrack/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/Saiiii0906/leetTrack/tree/master/1201-ugly-number-iii) |
+| [2063-vowels-of-all-substrings](https://github.com/Saiiii0906/leetTrack/tree/master/2063-vowels-of-all-substrings) |
 ## Graph Theory
 |  |
 | ------- |
