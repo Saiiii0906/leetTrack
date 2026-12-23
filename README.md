@@ -129,6 +129,7 @@ A collection of LeetCode questions!
 | [2951-find-the-peaks](https://github.com/Saiiii0906/leetTrack/tree/master/2951-find-the-peaks) |
 | [2965-find-missing-and-repeated-values](https://github.com/Saiiii0906/leetTrack/tree/master/2965-find-missing-and-repeated-values) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Saiiii0906/leetTrack/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
+| [3134-find-the-median-of-the-uniqueness-array](https://github.com/Saiiii0906/leetTrack/tree/master/3134-find-the-median-of-the-uniqueness-array) |
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/Saiiii0906/leetTrack/tree/master/3233-find-the-count-of-numbers-which-are-not-special) |
 | [3467-transform-array-by-parity](https://github.com/Saiiii0906/leetTrack/tree/master/3467-transform-array-by-parity) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Saiiii0906/leetTrack/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -367,6 +368,7 @@ A collection of LeetCode questions!
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Saiiii0906/leetTrack/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Saiiii0906/leetTrack/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/Saiiii0906/leetTrack/tree/master/2965-find-missing-and-repeated-values) |
+| [3134-find-the-median-of-the-uniqueness-array](https://github.com/Saiiii0906/leetTrack/tree/master/3134-find-the-median-of-the-uniqueness-array) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Saiiii0906/leetTrack/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Saiiii0906/leetTrack/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Saiiii0906/leetTrack/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -399,6 +401,7 @@ A collection of LeetCode questions!
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Saiiii0906/leetTrack/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Saiiii0906/leetTrack/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Saiiii0906/leetTrack/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [3134-find-the-median-of-the-uniqueness-array](https://github.com/Saiiii0906/leetTrack/tree/master/3134-find-the-median-of-the-uniqueness-array) |
 ## Counting
 |  |
 | ------- |
@@ -663,6 +666,7 @@ A collection of LeetCode questions!
 | [1901-find-a-peak-element-ii](https://github.com/Saiiii0906/leetTrack/tree/master/1901-find-a-peak-element-ii) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Saiiii0906/leetTrack/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Saiiii0906/leetTrack/tree/master/2333-minimum-sum-of-squared-difference) |
+| [3134-find-the-median-of-the-uniqueness-array](https://github.com/Saiiii0906/leetTrack/tree/master/3134-find-the-median-of-the-uniqueness-array) |
 ## Memoization
 |  |
 | ------- |
