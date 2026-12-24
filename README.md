@@ -451,6 +451,7 @@ A collection of LeetCode questions!
 | [0264-ugly-number-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Saiiii0906/leetTrack/tree/master/0279-perfect-squares) |
 | [0282-expression-add-operators](https://github.com/Saiiii0906/leetTrack/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/Saiiii0906/leetTrack/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Saiiii0906/leetTrack/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/Saiiii0906/leetTrack/tree/master/0371-sum-of-two-integers) |
 | [0415-add-strings](https://github.com/Saiiii0906/leetTrack/tree/master/0415-add-strings) |
@@ -594,6 +595,7 @@ A collection of LeetCode questions!
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Saiiii0906/leetTrack/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Saiiii0906/leetTrack/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
