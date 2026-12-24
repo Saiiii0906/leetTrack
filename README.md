@@ -426,6 +426,7 @@ A collection of LeetCode questions!
 | [0090-subsets-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0090-subsets-ii) |
 | [0371-sum-of-two-integers](https://github.com/Saiiii0906/leetTrack/tree/master/0371-sum-of-two-integers) |
 | [0645-set-mismatch](https://github.com/Saiiii0906/leetTrack/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0672-bulb-switcher-ii) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Saiiii0906/leetTrack/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Saiiii0906/leetTrack/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Saiiii0906/leetTrack/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -457,6 +458,7 @@ A collection of LeetCode questions!
 | [0415-add-strings](https://github.com/Saiiii0906/leetTrack/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Saiiii0906/leetTrack/tree/master/0509-fibonacci-number) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Saiiii0906/leetTrack/tree/master/0668-kth-smallest-number-in-multiplication-table) |
+| [0672-bulb-switcher-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Saiiii0906/leetTrack/tree/master/0877-stone-game) |
 | [0989-add-to-array-form-of-integer](https://github.com/Saiiii0906/leetTrack/tree/master/0989-add-to-array-form-of-integer) |
 | [1025-divisor-game](https://github.com/Saiiii0906/leetTrack/tree/master/1025-divisor-game) |
@@ -877,6 +879,7 @@ A collection of LeetCode questions!
 | [0079-word-search](https://github.com/Saiiii0906/leetTrack/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/Saiiii0906/leetTrack/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Saiiii0906/leetTrack/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Saiiii0906/leetTrack/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Saiiii0906/leetTrack/tree/master/0733-flood-fill) |
 | [1192-critical-connections-in-a-network](https://github.com/Saiiii0906/leetTrack/tree/master/1192-critical-connections-in-a-network) |
@@ -942,6 +945,7 @@ A collection of LeetCode questions!
 | [0279-perfect-squares](https://github.com/Saiiii0906/leetTrack/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/Saiiii0906/leetTrack/tree/master/0301-remove-invalid-parentheses) |
 | [0463-island-perimeter](https://github.com/Saiiii0906/leetTrack/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Saiiii0906/leetTrack/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Saiiii0906/leetTrack/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Saiiii0906/leetTrack/tree/master/0994-rotting-oranges) |
