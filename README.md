@@ -80,6 +80,7 @@ A collection of LeetCode questions!
 | [0989-add-to-array-form-of-integer](https://github.com/Saiiii0906/leetTrack/tree/master/0989-add-to-array-form-of-integer) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Saiiii0906/leetTrack/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/Saiiii0906/leetTrack/tree/master/0994-rotting-oranges) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Saiiii0906/leetTrack/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1004-max-consecutive-ones-iii](https://github.com/Saiiii0906/leetTrack/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Saiiii0906/leetTrack/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1052-grumpy-bookstore-owner](https://github.com/Saiiii0906/leetTrack/tree/master/1052-grumpy-bookstore-owner) |
@@ -387,6 +388,7 @@ A collection of LeetCode questions!
 | [0904-fruit-into-baskets](https://github.com/Saiiii0906/leetTrack/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Saiiii0906/leetTrack/tree/master/0992-subarrays-with-k-different-integers) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Saiiii0906/leetTrack/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1004-max-consecutive-ones-iii](https://github.com/Saiiii0906/leetTrack/tree/master/1004-max-consecutive-ones-iii) |
 | [1052-grumpy-bookstore-owner](https://github.com/Saiiii0906/leetTrack/tree/master/1052-grumpy-bookstore-owner) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/1248-count-number-of-nice-subarrays) |
@@ -428,6 +430,7 @@ A collection of LeetCode questions!
 | [0371-sum-of-two-integers](https://github.com/Saiiii0906/leetTrack/tree/master/0371-sum-of-two-integers) |
 | [0645-set-mismatch](https://github.com/Saiiii0906/leetTrack/tree/master/0645-set-mismatch) |
 | [0672-bulb-switcher-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0672-bulb-switcher-ii) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Saiiii0906/leetTrack/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Saiiii0906/leetTrack/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Saiiii0906/leetTrack/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Saiiii0906/leetTrack/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -698,6 +701,7 @@ A collection of LeetCode questions!
 | [0410-split-array-largest-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0410-split-array-largest-sum) |
 | [0930-binary-subarrays-with-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Saiiii0906/leetTrack/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Saiiii0906/leetTrack/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1004-max-consecutive-ones-iii](https://github.com/Saiiii0906/leetTrack/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Saiiii0906/leetTrack/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -787,6 +791,7 @@ A collection of LeetCode questions!
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Saiiii0906/leetTrack/tree/master/0239-sliding-window-maximum) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Saiiii0906/leetTrack/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -895,6 +900,7 @@ A collection of LeetCode questions!
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Saiiii0906/leetTrack/tree/master/0139-word-break) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Saiiii0906/leetTrack/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 ## Algorithm X
 |  |
 | ------- |
