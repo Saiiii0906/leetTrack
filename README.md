@@ -136,6 +136,7 @@ A collection of LeetCode questions!
 | [3467-transform-array-by-parity](https://github.com/Saiiii0906/leetTrack/tree/master/3467-transform-array-by-parity) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Saiiii0906/leetTrack/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Saiiii0906/leetTrack/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Saiiii0906/leetTrack/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Saiiii0906/leetTrack/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Saiiii0906/leetTrack/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -439,6 +440,7 @@ A collection of LeetCode questions!
 | [1684-count-the-number-of-consistent-strings](https://github.com/Saiiii0906/leetTrack/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Saiiii0906/leetTrack/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Saiiii0906/leetTrack/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Saiiii0906/leetTrack/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Math
 |  |
 | ------- |
@@ -582,6 +584,7 @@ A collection of LeetCode questions!
 | [2547-minimum-cost-to-split-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/Saiiii0906/leetTrack/tree/master/2787-ways-to-express-an-integer-as-sum-of-powers) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Saiiii0906/leetTrack/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Saiiii0906/leetTrack/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Stack
 |  |
@@ -977,6 +980,7 @@ A collection of LeetCode questions!
 | ------- |
 | [0684-redundant-connection](https://github.com/Saiiii0906/leetTrack/tree/master/0684-redundant-connection) |
 | [1192-critical-connections-in-a-network](https://github.com/Saiiii0906/leetTrack/tree/master/1192-critical-connections-in-a-network) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Saiiii0906/leetTrack/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Biconnected Component
 |  |
 | ------- |
@@ -1030,4 +1034,12 @@ A collection of LeetCode questions!
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Saiiii0906/leetTrack/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Saiiii0906/leetTrack/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
