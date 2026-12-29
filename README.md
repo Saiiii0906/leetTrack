@@ -124,6 +124,7 @@ A collection of LeetCode questions!
 | [2333-minimum-sum-of-squared-difference](https://github.com/Saiiii0906/leetTrack/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2386-find-the-k-sum-of-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/2386-find-the-k-sum-of-an-array) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Saiiii0906/leetTrack/tree/master/2395-find-subarrays-with-equal-sum) |
+| [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/Saiiii0906/leetTrack/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Saiiii0906/leetTrack/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Saiiii0906/leetTrack/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -441,6 +442,7 @@ A collection of LeetCode questions!
 | [1684-count-the-number-of-consistent-strings](https://github.com/Saiiii0906/leetTrack/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Saiiii0906/leetTrack/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Saiiii0906/leetTrack/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/Saiiii0906/leetTrack/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Saiiii0906/leetTrack/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Saiiii0906/leetTrack/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Math
@@ -616,6 +618,7 @@ A collection of LeetCode questions!
 | ------- |
 | [0319-bulb-switcher](https://github.com/Saiiii0906/leetTrack/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Saiiii0906/leetTrack/tree/master/1025-divisor-game) |
+| [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/Saiiii0906/leetTrack/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 ## Game Theory
 |  |
 | ------- |
