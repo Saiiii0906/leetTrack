@@ -112,6 +112,7 @@ A collection of LeetCode questions!
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Saiiii0906/leetTrack/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Saiiii0906/leetTrack/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Saiiii0906/leetTrack/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Saiiii0906/leetTrack/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2090-k-radius-subarray-averages](https://github.com/Saiiii0906/leetTrack/tree/master/2090-k-radius-subarray-averages) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Saiiii0906/leetTrack/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions!
 | [2053-kth-distinct-string-in-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2063-vowels-of-all-substrings](https://github.com/Saiiii0906/leetTrack/tree/master/2063-vowels-of-all-substrings) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Saiiii0906/leetTrack/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Saiiii0906/leetTrack/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Saiiii0906/leetTrack/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2262-total-appeal-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/2262-total-appeal-of-a-string) |
@@ -372,6 +374,7 @@ A collection of LeetCode questions!
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Saiiii0906/leetTrack/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/2062-count-vowel-substrings-of-a-string) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Saiiii0906/leetTrack/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Saiiii0906/leetTrack/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2262-total-appeal-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/2262-total-appeal-of-a-string) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Saiiii0906/leetTrack/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
@@ -431,6 +434,7 @@ A collection of LeetCode questions!
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Saiiii0906/leetTrack/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Saiiii0906/leetTrack/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Saiiii0906/leetTrack/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Saiiii0906/leetTrack/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/2547-minimum-cost-to-split-an-array) |
 | [3467-transform-array-by-parity](https://github.com/Saiiii0906/leetTrack/tree/master/3467-transform-array-by-parity) |
