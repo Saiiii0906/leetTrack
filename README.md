@@ -83,6 +83,7 @@ A collection of LeetCode questions!
 | [0992-subarrays-with-k-different-integers](https://github.com/Saiiii0906/leetTrack/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/Saiiii0906/leetTrack/tree/master/0994-rotting-oranges) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Saiiii0906/leetTrack/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
+| [0996-number-of-squareful-arrays](https://github.com/Saiiii0906/leetTrack/tree/master/0996-number-of-squareful-arrays) |
 | [1004-max-consecutive-ones-iii](https://github.com/Saiiii0906/leetTrack/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Saiiii0906/leetTrack/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1052-grumpy-bookstore-owner](https://github.com/Saiiii0906/leetTrack/tree/master/1052-grumpy-bookstore-owner) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions!
 | [0930-binary-subarrays-with-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Saiiii0906/leetTrack/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Saiiii0906/leetTrack/tree/master/0992-subarrays-with-k-different-integers) |
+| [0996-number-of-squareful-arrays](https://github.com/Saiiii0906/leetTrack/tree/master/0996-number-of-squareful-arrays) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/1248-count-number-of-nice-subarrays) |
 | [1357-apply-discount-every-n-orders](https://github.com/Saiiii0906/leetTrack/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Saiiii0906/leetTrack/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -459,6 +461,7 @@ A collection of LeetCode questions!
 | [0672-bulb-switcher-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0672-bulb-switcher-ii) |
 | [0784-letter-case-permutation](https://github.com/Saiiii0906/leetTrack/tree/master/0784-letter-case-permutation) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Saiiii0906/leetTrack/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
+| [0996-number-of-squareful-arrays](https://github.com/Saiiii0906/leetTrack/tree/master/0996-number-of-squareful-arrays) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Saiiii0906/leetTrack/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Saiiii0906/leetTrack/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Saiiii0906/leetTrack/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -497,6 +500,7 @@ A collection of LeetCode questions!
 | [0672-bulb-switcher-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Saiiii0906/leetTrack/tree/master/0877-stone-game) |
 | [0989-add-to-array-form-of-integer](https://github.com/Saiiii0906/leetTrack/tree/master/0989-add-to-array-form-of-integer) |
+| [0996-number-of-squareful-arrays](https://github.com/Saiiii0906/leetTrack/tree/master/0996-number-of-squareful-arrays) |
 | [1025-divisor-game](https://github.com/Saiiii0906/leetTrack/tree/master/1025-divisor-game) |
 | [1201-ugly-number-iii](https://github.com/Saiiii0906/leetTrack/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/1248-count-number-of-nice-subarrays) |
@@ -602,6 +606,7 @@ A collection of LeetCode questions!
 | [0877-stone-game](https://github.com/Saiiii0906/leetTrack/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/Saiiii0906/leetTrack/tree/master/0907-sum-of-subarray-minimums) |
 | [0940-distinct-subsequences-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0940-distinct-subsequences-ii) |
+| [0996-number-of-squareful-arrays](https://github.com/Saiiii0906/leetTrack/tree/master/0996-number-of-squareful-arrays) |
 | [1025-divisor-game](https://github.com/Saiiii0906/leetTrack/tree/master/1025-divisor-game) |
 | [1143-longest-common-subsequence](https://github.com/Saiiii0906/leetTrack/tree/master/1143-longest-common-subsequence) |
 | [2063-vowels-of-all-substrings](https://github.com/Saiiii0906/leetTrack/tree/master/2063-vowels-of-all-substrings) |
@@ -894,6 +899,7 @@ A collection of LeetCode questions!
 | [0301-remove-invalid-parentheses](https://github.com/Saiiii0906/leetTrack/tree/master/0301-remove-invalid-parentheses) |
 | [0494-target-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0494-target-sum) |
 | [0784-letter-case-permutation](https://github.com/Saiiii0906/leetTrack/tree/master/0784-letter-case-permutation) |
+| [0996-number-of-squareful-arrays](https://github.com/Saiiii0906/leetTrack/tree/master/0996-number-of-squareful-arrays) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Saiiii0906/leetTrack/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 ## Binary Indexed Tree
 |  |
@@ -1075,5 +1081,6 @@ A collection of LeetCode questions!
 ## Bitmask
 |  |
 | ------- |
+| [0996-number-of-squareful-arrays](https://github.com/Saiiii0906/leetTrack/tree/master/0996-number-of-squareful-arrays) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Saiiii0906/leetTrack/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
