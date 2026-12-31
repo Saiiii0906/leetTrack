@@ -1013,6 +1013,7 @@ A collection of LeetCode questions!
 | ------- |
 | [0684-redundant-connection](https://github.com/Saiiii0906/leetTrack/tree/master/0684-redundant-connection) |
 | [1192-critical-connections-in-a-network](https://github.com/Saiiii0906/leetTrack/tree/master/1192-critical-connections-in-a-network) |
+| [1791-find-center-of-star-graph](https://github.com/Saiiii0906/leetTrack/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Saiiii0906/leetTrack/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Biconnected Component
 |  |
