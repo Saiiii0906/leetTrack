@@ -114,6 +114,7 @@ A collection of LeetCode questions!
 | [1992-find-all-groups-of-farmland](https://github.com/Saiiii0906/leetTrack/tree/master/1992-find-all-groups-of-farmland) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Saiiii0906/leetTrack/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2055-plates-between-candles](https://github.com/Saiiii0906/leetTrack/tree/master/2055-plates-between-candles) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Saiiii0906/leetTrack/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Saiiii0906/leetTrack/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Saiiii0906/leetTrack/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -300,6 +301,7 @@ A collection of LeetCode questions!
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Saiiii0906/leetTrack/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Saiiii0906/leetTrack/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Saiiii0906/leetTrack/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2055-plates-between-candles](https://github.com/Saiiii0906/leetTrack/tree/master/2055-plates-between-candles) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Saiiii0906/leetTrack/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2063-vowels-of-all-substrings](https://github.com/Saiiii0906/leetTrack/tree/master/2063-vowels-of-all-substrings) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Saiiii0906/leetTrack/tree/master/2085-count-common-words-with-one-occurrence) |
@@ -718,6 +720,7 @@ A collection of LeetCode questions!
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Saiiii0906/leetTrack/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Saiiii0906/leetTrack/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1901-find-a-peak-element-ii](https://github.com/Saiiii0906/leetTrack/tree/master/1901-find-a-peak-element-ii) |
+| [2055-plates-between-candles](https://github.com/Saiiii0906/leetTrack/tree/master/2055-plates-between-candles) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Saiiii0906/leetTrack/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Saiiii0906/leetTrack/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3134-find-the-median-of-the-uniqueness-array](https://github.com/Saiiii0906/leetTrack/tree/master/3134-find-the-median-of-the-uniqueness-array) |
@@ -751,6 +754,7 @@ A collection of LeetCode questions!
 | [1248-count-number-of-nice-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Saiiii0906/leetTrack/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Saiiii0906/leetTrack/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2055-plates-between-candles](https://github.com/Saiiii0906/leetTrack/tree/master/2055-plates-between-candles) |
 | [2256-minimum-average-difference](https://github.com/Saiiii0906/leetTrack/tree/master/2256-minimum-average-difference) |
 | [2485-find-the-pivot-integer](https://github.com/Saiiii0906/leetTrack/tree/master/2485-find-the-pivot-integer) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saiiii0906/leetTrack/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
