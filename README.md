@@ -125,6 +125,7 @@ A collection of LeetCode questions!
 | [2104-sum-of-subarray-ranges](https://github.com/Saiiii0906/leetTrack/tree/master/2104-sum-of-subarray-ranges) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/Saiiii0906/leetTrack/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Saiiii0906/leetTrack/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2239-find-closest-number-to-zero](https://github.com/Saiiii0906/leetTrack/tree/master/2239-find-closest-number-to-zero) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Saiiii0906/leetTrack/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/Saiiii0906/leetTrack/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Saiiii0906/leetTrack/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
