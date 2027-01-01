@@ -496,6 +496,7 @@ A collection of LeetCode questions!
 | [0319-bulb-switcher](https://github.com/Saiiii0906/leetTrack/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Saiiii0906/leetTrack/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/Saiiii0906/leetTrack/tree/master/0371-sum-of-two-integers) |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0415-add-strings](https://github.com/Saiiii0906/leetTrack/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Saiiii0906/leetTrack/tree/master/0509-fibonacci-number) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Saiiii0906/leetTrack/tree/master/0668-kth-smallest-number-in-multiplication-table) |
@@ -598,6 +599,7 @@ A collection of LeetCode questions!
 | [0264-ugly-number-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Saiiii0906/leetTrack/tree/master/0279-perfect-squares) |
 | [0354-russian-doll-envelopes](https://github.com/Saiiii0906/leetTrack/tree/master/0354-russian-doll-envelopes) |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0392-is-subsequence](https://github.com/Saiiii0906/leetTrack/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Saiiii0906/leetTrack/tree/master/0416-partition-equal-subset-sum) |
@@ -652,6 +654,7 @@ A collection of LeetCode questions!
 ## Game Theory
 |  |
 | ------- |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0877-stone-game](https://github.com/Saiiii0906/leetTrack/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/Saiiii0906/leetTrack/tree/master/1025-divisor-game) |
 ## Enumeration
@@ -1087,4 +1090,8 @@ A collection of LeetCode questions!
 | ------- |
 | [0996-number-of-squareful-arrays](https://github.com/Saiiii0906/leetTrack/tree/master/0996-number-of-squareful-arrays) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Saiiii0906/leetTrack/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Minimax
+|  |
+| ------- |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/Saiiii0906/leetTrack/tree/master/0375-guess-number-higher-or-lower-ii) |
 <!---LeetCode Topics End-->
